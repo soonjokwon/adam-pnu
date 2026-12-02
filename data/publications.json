@@ -1112,6 +1112,23 @@
   },
   {
    "type": "conf-intl",
+   "no": "28",
+   "year": "2026",
+   "authors": "Y. Jeon, J.-H. Hyun, K.T. Shin, J.H. Jeong, S. Kwon, H. Kim",
+   "title": "Robotic Spray Coating Path Generation and Optimization Using Deep Reinforcement Learning",
+   "topics": "rl; rb",
+   "venue": "SMART & SOFT 2026",
+   "details": "Jeju, Korea, 2026.11.21~25. (11.25.)",
+   "date": "2026-11-25",
+   "presentation": "",
+   "status": "presented",
+   "link": "",
+   "note": "Best Paper Award",
+   "extra_label": "",
+   "extra_link": ""
+  },
+  {
+   "type": "conf-intl",
    "no": "27",
    "year": "2026",
    "authors": "Y. Jeon, T. Kim, C. Lee, K. Kim, S. Kwon",
