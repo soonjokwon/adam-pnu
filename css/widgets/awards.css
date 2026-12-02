@@ -24,7 +24,7 @@
 .aw-split i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; vertical-align: 1px; }
 
 .aw-dot-paper { background: var(--navy); }
-.aw-dot-presentation { background: #fff; box-shadow: inset 0 0 0 2px var(--blue); }
+.aw-dot-presentation { background: #2f9d6a; }
 .aw-dot-competition { background: var(--accent); }
 
 .aw-timeline { position: relative; margin-top: 8px; }
@@ -85,11 +85,11 @@
   border-radius: 50%;
 }
 .aw-card[data-cat="paper"]::before { background: var(--navy); }
-.aw-card[data-cat="presentation"]::before { background: #fff; box-shadow: inset 0 0 0 2px var(--blue); }
+.aw-card[data-cat="presentation"]::before { background: #2f9d6a; }
 .aw-card[data-cat="competition"]::before { background: var(--accent); }
 .aw-card[data-cat="competition"] { border-top: 2px solid var(--accent); }
 .aw-card[data-cat="paper"] { border-top: 2px solid var(--navy); }
-.aw-card[data-cat="presentation"] { border-top: 2px solid var(--blue); }
+.aw-card[data-cat="presentation"] { border-top: 2px solid #2f9d6a; }
 
 .aw-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .aw-date { font-family: var(--font-mono); font-size: 11px; color: var(--navy); letter-spacing: 0.04em; font-weight: 500; }
