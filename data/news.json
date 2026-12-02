@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "news",
- "extracted": "2026-12-02T02:03:51Z",
+ "extracted": "2026-12-02T07:15:41Z",
  "note": "Home Latest News + Board · News. tag: Paper | Award | Project | Event | Member.",
  "columns": [
   "date",
@@ -34,9 +34,9 @@
   },
   {
    "date": "2026-11-25",
-   "title_ko": "전예성, SMART & SOFT 2026 Best Paper Award",
-   "title_en": "Yeseong received the Best Paper Award at SMART & SOFT 2026.",
-   "tag": "Award",
+   "title_ko": "전성, SMART & SOFT 2026 Best Paper Award",
+   "title_en": "",
+   "tag": "",
    "link": "",
    "image": "",
    "link2": ""
@@ -172,7 +172,7 @@
    "title_ko": "한국연구재단 신진연구(유형B) 선정 — 적층제조 자율 재설계",
    "title_en": "Selected for an NRF Early-Career Grant (Type B) on autonomous redesign for additive manufacturing (2026.03–2030.02).",
    "tag": "Project",
-   "link": "https://sites.google.com/view/adam-pnu/research",
+   "link": "https://soonjokwon.github.io/adam-pnu/research",
    "image": "",
    "link2": ""
   },
