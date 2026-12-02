@@ -185,7 +185,6 @@
 
 .news-tag,
 .news-date,
-.news-det,
 .news-open {
   font-family: var(--font-mono);
   letter-spacing: 0.06em;
@@ -280,15 +279,10 @@
   margin-top: auto;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 8px;
   padding-top: 2px;
   min-width: 0;
-}
-
-.news-det {
-  font-size: 9px;
-  color: var(--ink-dim);
 }
 
 .news-links {
@@ -406,7 +400,7 @@
   .news-side-nav { padding: 12px 0 4px; }
   .news-side-nav button { height: 34px; }
   .news-card { gap: 4px; padding: 8px 10px; }
-  .news-photo, .news-en, .news-det { display: none; }
+  .news-photo, .news-en { display: none; }
   .news-title { -webkit-line-clamp: 2; font-size: 13px; }
 }
 @media (max-height: 210px) {

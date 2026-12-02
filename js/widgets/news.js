@@ -30,8 +30,6 @@
   }
 
   var A = window.ADAM;
-  function pad(n) { return String(n).padStart(2, "0"); }
-
   function displayDate(iso) {
     if (!iso) return "—";
     return iso.slice(2).replace(/-/g, ".");
@@ -242,10 +240,6 @@
 
     var foot = document.createElement("div");
     foot.className = "news-foot";
-    var det = document.createElement("span");
-    det.className = "news-det";
-    det.textContent = "DET " + pad(index + 1);
-    foot.appendChild(det);
     var links = document.createElement("span");
     links.className = "news-links";
     if (item.link2) {
