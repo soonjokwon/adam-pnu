@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "awards",
- "extracted": "2026-12-02T08:05:01Z",
+ "extracted": "2026-12-02T13:03:58Z",
  "note": "category: paper | presentation | competition.",
  "columns": [
   "date",
@@ -61,7 +61,7 @@
    "award": "Best Paper Award",
    "recipients": "Y. Jeon, J.-H. Hyun, K.T. Shin, J.H. Jeong, S. Kwon, H. Kim",
    "title": "Robotic Spray Coating Path Generation and Optimization Using Deep Reinforcement Learning",
-   "event": "SMART & SOFT 2026, Jeju Island, Republic of Korea, November 21–25, 2026",
+   "event": "SMART & SOFT 2026",
    "organizer": "",
    "link": ""
   },
