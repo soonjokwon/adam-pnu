@@ -335,11 +335,6 @@
   outline-offset: 2px;
 }
 
-.news-open.is-empty {
-  color: var(--ink-dim);
-  font-weight: 500;
-}
-
 .news-photo {
   display: block;
   width: calc(100% + 2 * clamp(8px, 1.5vw, 12px));

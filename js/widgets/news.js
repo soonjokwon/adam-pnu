@@ -250,20 +250,15 @@
       two.setAttribute("aria-label", item.title_ko + " — 두 번째 링크");
       links.appendChild(two);
     }
-    var open;
     if (item.link) {
-      open = document.createElement("a");
+      var open = document.createElement("a");
       open.href = item.link; open.target = "_blank"; open.rel = "noopener";
       open.className = "news-open";
       open.textContent = item.link2 ? "LINK 1 ↗" : "OPEN ↗";
       open.setAttribute("aria-label", item.title_ko + " — 링크 열기");
-    } else {
-      open = document.createElement("span");
-      open.className = "news-open is-empty";
-      open.textContent = "NO REF";
+      links.appendChild(open);
     }
-    links.appendChild(open);
-    foot.appendChild(links);
+    if (links.childNodes.length) foot.appendChild(links);
     card.appendChild(foot);
     return card;
   }
