@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "awards",
- "extracted": "2026-12-02T07:15:41Z",
+ "extracted": "2026-12-02T07:17:02Z",
  "note": "category: paper | presentation | competition.",
  "columns": [
   "date",
@@ -53,6 +53,16 @@
    "title": "조선해양 기자재 3D CAD 단품 데이터 간략화 시스템 개발",
    "event": "한국CAD/CAM학회 논문집, 18(3), 167-176",
    "organizer": "한국CAD/CAM학회",
+   "link": ""
+  },
+  {
+   "date": "2026-11-25",
+   "category": "presentation",
+   "award": "Best Paper Award",
+   "recipients": "Y. Jeon, J.-H. Hyun, K.T. Shin, J.H. Jeong, S. Kwon, H. Kim",
+   "title": "",
+   "event": "",
+   "organizer": "",
    "link": ""
   },
   {

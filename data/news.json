@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "news",
- "extracted": "2026-12-02T07:15:41Z",
+ "extracted": "2026-12-02T07:17:02Z",
  "note": "Home Latest News + Board · News. tag: Paper | Award | Project | Event | Member.",
  "columns": [
   "date",
@@ -34,9 +34,9 @@
   },
   {
    "date": "2026-11-25",
-   "title_ko": "전성, SMART & SOFT 2026 Best Paper Award",
-   "title_en": "",
-   "tag": "",
+   "title_ko": "전예성, SMART & SOFT 2026 Best Paper Award",
+   "title_en": "Yeseong received the Best Paper Award at SMART & SOFT 2026.",
+   "tag": "Award",
    "link": "",
    "image": "",
    "link2": ""
