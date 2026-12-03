@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "awards",
- "extracted": "2026-12-03T15:59:44Z",
+ "extracted": "2026-12-03T16:52:21Z",
  "note": "category: paper | presentation | competition.",
  "columns": [
   "date",
@@ -143,7 +143,7 @@
    "title": "케이블 자동 라우팅을 위한 강화학습 기반 최적 케이블 형상 생성 방안",
    "event": "2024년 한국기계가공학회 춘계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11759765"
   },
   {
    "date": "2024-01-31",
@@ -253,7 +253,7 @@
    "title": "효율적인 3D 프린팅을 위한 부품 분해 최적화",
    "event": "대한기계학회 대구경북지회 2020년 춘추계통합학술대회",
    "organizer": "",
-   "link": ""
+   "link": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10523588"
   },
   {
    "date": "2015-08-19",
@@ -263,7 +263,7 @@
    "title": "형상 복잡도를 이용한 특징형상 기반 3D CAD 모델의 단순화",
    "event": "2015 한국CAD/CAM학회 하계학술대회, 용인",
    "organizer": "한국CAD/CAM학회",
-   "link": ""
+   "link": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE06517048"
   },
   {
    "date": "2014-11-01",
