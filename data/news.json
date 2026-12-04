@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "news",
- "extracted": "2026-12-03T16:57:47Z",
+ "extracted": "2026-12-04T03:25:09Z",
  "note": "Home Latest News + Board · News. tag: Paper | Award | Project | Event | Member.",
  "columns": [
   "date",
@@ -14,6 +14,15 @@
   "link2"
  ],
  "items": [
+  {
+   "date": "2026-12-04",
+   "title_ko": "김정현, 한국정밀공학회 2026 추계학술대회 포스터 발표",
+   "title_en": "김정현 presented a poster at the KSPE 2026 Autumn Conference in Changwon.",
+   "tag": "Event",
+   "link": "",
+   "image": "",
+   "link2": ""
+  },
   {
    "date": "2026-11-30",
    "title_ko": "김호건·이화정 학사과정, 학부연구생으로 합류",
