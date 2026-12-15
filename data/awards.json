@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "awards",
- "extracted": "2026-12-15T15:35:04Z",
+ "extracted": "2026-12-15T16:04:11Z",
  "note": "category: paper | presentation | competition.",
  "columns": [
   "date",
@@ -64,16 +64,6 @@
    "event": "한국CAD/CAM학회 논문집, 18(3), 167-176",
    "organizer": "한국CAD/CAM학회",
    "link": "https://doi.org/10.7315/CADCAM.2013.167"
-  },
-  {
-   "date": "2026-12-03",
-   "category": "paper",
-   "award": "적층제조시스템부문 최우수 논문상",
-   "recipients": "이초빈, 전예성, 박재민, 정진호, 신규태, 손현진, 이동완, 박지민, 김현찬, 권순조",
-   "title": "금속 적층 제조 기반 격자 구조를 적용한 유도 미사일 조종 날개의 경량화 설계",
-   "event": "한국정밀공학회지, 43(7), 767-778",
-   "organizer": "한국정밀공학회",
-   "link": "https://doi.org/10.7736/JKSPE.026.00026"
   },
   {
    "date": "2026-11-25",
@@ -404,6 +394,16 @@
    "event": "제6회 3D프린팅 BIZCON경진대회, 국방 부문",
    "organizer": "3D프린팅산업협회",
    "link": ""
+  },
+  {
+   "date": "2026-12-03",
+   "category": "paper",
+   "award": "적층제조시스템부문 최우수 논문상",
+   "recipients": "이초빈, 전예성, 박재민, 정진호, 신규태, 손현진, 이동완, 박지민, 김현찬, 권순조",
+   "title": "금속 적층 제조 기반 격자 구조를 적용한 유도 미사일 조종 날개의 경량화 설계",
+   "event": "한국정밀공학회지, 43(7), 767-778",
+   "organizer": "한국정밀공학회",
+   "link": "https://doi.org/10.7736/JKSPE.026.00026"
   }
  ]
 }

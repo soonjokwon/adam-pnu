@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "gallery",
- "extracted": "2026-12-15T15:35:04Z",
+ "extracted": "2026-12-15T16:04:11Z",
  "note": "group: PNU | KIT. image: assets/gallery/… preferred.",
  "columns": [
   "date",
@@ -23,13 +23,6 @@
    "date": "2026-12-04",
    "caption": "한국정밀공학회 2026 추계학술대회 발표",
    "image": "assets/gallery/photo-38.jpg",
-   "group": "PNU",
-   "link": ""
-  },
-  {
-   "date": "2026-12-03",
-   "caption": "KSPE Young Researcher Award 수상 (2026 한국정밀공학회 추계학술대회, 창원)",
-   "image": "assets/gallery/photo-39.jpg",
    "group": "PNU",
    "link": ""
   },
@@ -283,6 +276,13 @@
    "caption": "스승의날 기념",
    "image": "assets/gallery/photo-23.jpg",
    "group": "KIT",
+   "link": ""
+  },
+  {
+   "date": "2026-12-03",
+   "caption": "KSPE Young Researcher Award 수상 (2026 한국정밀공학회 추계학술대회, 창원)",
+   "image": "assets/gallery/photo-39.jpg",
+   "group": "PNU",
    "link": ""
   },
   {

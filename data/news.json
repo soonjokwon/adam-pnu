@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "news",
- "extracted": "2026-12-15T15:35:04Z",
+ "extracted": "2026-12-15T16:04:11Z",
  "note": "Home Latest News + Board · News. tag: Paper | Award | Project | Event | Member.",
  "columns": [
   "date",
@@ -29,15 +29,6 @@
    "title_en": "Prof. Kwon received the KSPE Young Researcher Award (스마트생산시스템 부문) at the KSPE 2026 Autumn Conference.",
    "tag": "Award",
    "link": "",
-   "image": "",
-   "link2": ""
-  },
-  {
-   "date": "2026-12-03",
-   "title_ko": "이초빈 외, 한국정밀공학회 적층제조시스템부문 최우수 논문상",
-   "title_en": "이초빈 et al. received the Best Paper Award of the Additive Manufacturing Systems Division (적층제조시스템부문 최우수 논문상) from the Korean Society for Precision Engineering.",
-   "tag": "Award",
-   "link": "https://doi.org/10.7736/JKSPE.026.00026",
    "image": "",
    "link2": ""
   },
@@ -470,6 +461,15 @@
    "title_en": "DADI Lab@KIT opened!",
    "tag": "Event",
    "link": "",
+   "image": "",
+   "link2": ""
+  },
+  {
+   "date": "2026-12-03",
+   "title_ko": "이초빈 외, 한국정밀공학회 적층제조시스템부문 최우수 논문상",
+   "title_en": "이초빈 et al. received the Best Paper Award of the Additive Manufacturing Systems Division (적층제조시스템부문 최우수 논문상) from the Korean Society for Precision Engineering.",
+   "tag": "Award",
+   "link": "https://doi.org/10.7736/JKSPE.026.00026",
    "image": "",
    "link2": ""
   }
