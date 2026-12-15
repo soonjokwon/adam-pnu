@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "sections",
- "extracted": "2026-12-04T03:25:09Z",
+ "extracted": "2026-12-15T15:35:04Z",
  "note": "block/section/type text blocks (Professor, Recruiting, Research, Home).",
  "columns": [
   "block",
@@ -155,15 +155,6 @@
    "type": "entry",
    "sub": "",
    "text": "**인하대학교** 조선해양공학 학사 (2008.03~2011.08)",
-   "link": "",
-   "image": ""
-  },
-  {
-   "block": "professor",
-   "section": "Honors & Awards (Selected)",
-   "type": "entry",
-   "sub": "",
-   "text": "**KSPE Young Researcher Award (스마트생산시스템 부문)**, 한국정밀공학회 (2026.12)",
    "link": "",
    "image": ""
   },

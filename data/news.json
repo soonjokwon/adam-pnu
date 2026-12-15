@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "news",
- "extracted": "2026-12-04T03:25:09Z",
+ "extracted": "2026-12-15T15:35:04Z",
  "note": "Home Latest News + Board · News. tag: Paper | Award | Project | Event | Member.",
  "columns": [
   "date",
@@ -19,15 +19,6 @@
    "title_ko": "김정현, 한국정밀공학회 2026 추계학술대회 포스터 발표",
    "title_en": "김정현 presented a poster at the KSPE 2026 Autumn Conference in Changwon.",
    "tag": "Event",
-   "link": "",
-   "image": "",
-   "link2": ""
-  },
-  {
-   "date": "2026-12-03",
-   "title_ko": "권순조 교수, 한국정밀공학회 KSPE Young Researcher Award 수상 (스마트생산시스템 부문)",
-   "title_en": "Prof. Kwon received the KSPE Young Researcher Award (스마트생산시스템 부문) at the KSPE 2026 Autumn Conference.",
-   "tag": "Award",
    "link": "",
    "image": "",
    "link2": ""
