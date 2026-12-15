@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "publications",
- "extracted": "2026-12-15T16:04:11Z",
+ "extracted": "2026-12-15T16:06:35Z",
  "note": "type: journal-intl | journal-kr | conf-intl | conf-kr | in-prep | other.",
  "columns": [
   "type",
@@ -834,7 +834,7 @@
    "presentation": "",
    "status": "published",
    "link": "https://doi.org/10.7736/JKSPE.026.00026",
-   "note": "Editor-in-Chief’s Choice; 적층제조시스템부문 최우수 논문상",
+   "note": "Editor-in-Chief’s Choice; 최우수논문상",
    "extra_label": "",
    "extra_link": ""
   },
