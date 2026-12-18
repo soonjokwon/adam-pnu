@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "publications",
- "extracted": "2026-12-18T08:41:37Z",
+ "extracted": "2026-12-18T09:08:06Z",
  "note": "type: journal-intl | journal-kr | conf-intl | conf-kr | in-prep | other.",
  "columns": [
   "type",
@@ -1148,7 +1148,7 @@
    "type": "conf-intl",
    "no": "30",
    "year": "2026",
-   "authors": "S. Kwon, H. Park",
+   "authors": "H. Park, S. Kwon",
    "title": "Preference-aware Part Decomposition for Additive Manufacturing via Reinforcement Learning from Human Feedback",
    "topics": "am; rl",
    "venue": "ISDAM 2026",

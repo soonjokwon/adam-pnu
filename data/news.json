@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "news",
- "extracted": "2026-12-18T08:41:37Z",
+ "extracted": "2026-12-18T09:08:06Z",
  "note": "Home Latest News + Board · News. tag: Paper | Award | Project | Event | Member.",
  "columns": [
   "date",
@@ -26,7 +26,7 @@
   {
    "date": "2026-12-04",
    "title_ko": "김정현, 한국정밀공학회 2026 추계학술대회 포스터 발표",
-   "title_en": "김정현 presented a poster at the KSPE 2026 Autumn Conference in Changwon.",
+   "title_en": "Jeonghyeon Kim presented a poster at the KSPE 2026 Autumn Conference in Changwon.",
    "tag": "Event",
    "link": "",
    "image": "",
@@ -89,7 +89,7 @@
   {
    "date": "2026-11-02",
    "title_ko": "류경호 학사과정, 학부연구생으로 합류",
-   "title_en": "류경호 joined ADAM Lab as an undergraduate researcher.",
+   "title_en": "Kyeong-Ho Ryu joined ADAM Lab as an undergraduate researcher.",
    "tag": "Member",
    "link": "",
    "image": "",
@@ -170,7 +170,7 @@
   {
    "date": "2026-04-01",
    "title_ko": "박우준 학사과정, 학부연구생으로 합류",
-   "title_en": "박우준 joined ADAM Lab as an undergraduate researcher.",
+   "title_en": "Woo-Jun Park joined ADAM Lab as an undergraduate researcher.",
    "tag": "Member",
    "link": "",
    "image": "",
@@ -179,7 +179,7 @@
   {
    "date": "2026-03-18",
    "title_ko": "예브게니 유가이 학사과정, 학부연구생으로 합류",
-   "title_en": "예브게니 유가이 joined ADAM Lab as an undergraduate researcher.",
+   "title_en": "Yevgeniy Yugai joined ADAM Lab as an undergraduate researcher.",
    "tag": "Member",
    "link": "",
    "image": "",
@@ -188,7 +188,7 @@
   {
    "date": "2026-03-18",
    "title_ko": "심현수 학사과정, 학부연구생으로 합류",
-   "title_en": "심현수 joined ADAM Lab as an undergraduate researcher.",
+   "title_en": "Hyeonsu Shim joined ADAM Lab as an undergraduate researcher.",
    "tag": "Member",
    "link": "",
    "image": "",
@@ -206,7 +206,7 @@
   {
    "date": "2026-03-10",
    "title_ko": "문광민 학사과정, 학부연구생으로 합류",
-   "title_en": "문광민 joined ADAM Lab as an undergraduate researcher.",
+   "title_en": "Gwangmin Moon joined ADAM Lab as an undergraduate researcher.",
    "tag": "Member",
    "link": "",
    "image": "",
@@ -215,7 +215,7 @@
   {
    "date": "2026-03-04",
    "title_ko": "김동빈 학사과정, 학부연구생으로 합류",
-   "title_en": "김동빈 joined ADAM Lab as an undergraduate researcher.",
+   "title_en": "Dongbin Kim joined ADAM Lab as an undergraduate researcher.",
    "tag": "Member",
    "link": "",
    "image": "",
@@ -476,7 +476,7 @@
   {
    "date": "2026-12-03",
    "title_ko": "이초빈 외, 한국정밀공학회 적층제조시스템부문 최우수 논문상",
-   "title_en": "이초빈 et al. received the Best Paper Award of the Additive Manufacturing Systems Division (적층제조시스템부문 최우수 논문상) from the Korean Society for Precision Engineering.",
+   "title_en": "Chobin Lee et al. received the Best Paper Award of the Additive Manufacturing Systems Division (적층제조시스템부문 최우수 논문상) from the Korean Society for Precision Engineering.",
    "tag": "Award",
    "link": "https://doi.org/10.7736/JKSPE.026.00026",
    "image": "",
