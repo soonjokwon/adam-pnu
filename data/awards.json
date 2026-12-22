@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "awards",
- "extracted": "2026-12-22T01:04:55Z",
+ "extracted": "2026-12-22T05:23:13Z",
  "note": "category: paper | presentation | competition.",
  "columns": [
   "date",
@@ -12,7 +12,8 @@
   "title",
   "event",
   "organizer",
-  "link"
+  "link",
+  "certificate"
  ],
  "items": [
   {
@@ -23,7 +24,8 @@
    "title": "",
    "event": "2026 한국정밀공학회 추계학술대회",
    "organizer": "한국정밀공학회",
-   "link": ""
+   "link": "",
+   "certificate": ""
   },
   {
    "date": "2026-11-13",
@@ -33,7 +35,8 @@
    "title": "오리가미를 적용한 미래 모빌리티용 다기능 탁자 설계",
    "event": "기술과 교육, 13(2), 145-155",
    "organizer": "대한기계학회",
-   "link": "https://doi.org/10.3795/KSME-C.2025.13.2.145"
+   "link": "https://doi.org/10.3795/KSME-C.2025.13.2.145",
+   "certificate": "assets/awards/2026-11-ksme-c-best-paper.jpg"
   },
   {
    "date": "2026-02-10",
@@ -43,7 +46,8 @@
    "title": "심층 강화학습을 활용한 3D 전기 패널의 자동 케이블 라우팅",
    "event": "한국CDE학회 논문집, 30(1), 122-135",
    "organizer": "한국CDE학회",
-   "link": "https://doi.org/10.7315/CDE.2025.122"
+   "link": "https://doi.org/10.7315/CDE.2025.122",
+   "certificate": "assets/awards/2026-02-gaheon-award.jpg"
   },
   {
    "date": "2024-11-07",
@@ -53,7 +57,8 @@
    "title": "적층 제조 고려 설계에 기반한 연질 소재 유도탄 보호 덮개 설계 및 제작",
    "event": "대한기계학회 논문집 A권, 47(10), 829-840",
    "organizer": "대한기계학회",
-   "link": "https://doi.org/10.3795/KSME-A.2023.47.10.829"
+   "link": "https://doi.org/10.3795/KSME-A.2023.47.10.829",
+   "certificate": "assets/awards/2024-11-ksme-a-best-paper.jpg"
   },
   {
    "date": "2014-02-01",
@@ -63,7 +68,8 @@
    "title": "조선해양 기자재 3D CAD 단품 데이터 간략화 시스템 개발",
    "event": "한국CAD/CAM학회 논문집, 18(3), 167-176",
    "organizer": "한국CAD/CAM학회",
-   "link": "https://doi.org/10.7315/CADCAM.2013.167"
+   "link": "https://doi.org/10.7315/CADCAM.2013.167",
+   "certificate": ""
   },
   {
    "date": "2026-12-18",
@@ -73,7 +79,8 @@
    "title": "LLM-assisted multi-agent part redesign for additive manufacturing using a knowledge graph",
    "event": "ISDAM 2026",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2026-12-isdam-yugai.jpg"
   },
   {
    "date": "2026-11-27",
@@ -83,7 +90,8 @@
    "title": "VLM 검토를 결합한 레이캐스팅 기반 절삭가공 셋업 계획",
    "event": "2026 한국기계가공학회 추계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2026-11-ksmpe-shim.jpg"
   },
   {
    "date": "2026-11-25",
@@ -93,7 +101,8 @@
    "title": "Robotic Spray Coating Path Generation and Optimization Using Deep Reinforcement Learning",
    "event": "SMART & SOFT 2026",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2026-11-smartsoft-jeon.jpg"
   },
   {
    "date": "2026-08-21",
@@ -103,7 +112,8 @@
    "title": "산업 디자인 초기 단계에서의 간섭 검증을 위한 지식 기반 강화 학습",
    "event": "한국CDE학회 2026 하계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2026-08-cde-summer-park.jpg"
   },
   {
    "date": "2026-02-11",
@@ -113,7 +123,8 @@
    "title": "비수밀 CAD 데이터의 내부 형상 제거를 위한 NeuS 가이드 하이브리드 레이캐스팅 기법",
    "event": "한국CDE학회 2026 동계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": ""
   },
   {
    "date": "2025-08-22",
@@ -123,7 +134,8 @@
    "title": "화재 확산과 군중 행동을 고려한 강화학습 기반 대피 보조 에이전트 개발",
    "event": "한국CDE학회 2025 하계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2025-08-cde-summer-kim.jpg"
   },
   {
    "date": "2025-08-22",
@@ -133,7 +145,8 @@
    "title": "금속 적층 제조 기반 유도 미사일 조종 날개의 최적 격자 구조 선정",
    "event": "한국CDE학회 2025 하계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2025-08-cde-summer-lee.jpg"
   },
   {
    "date": "2025-02-21",
@@ -143,7 +156,8 @@
    "title": "설명 가능한 적정 제조 방식 추천을 위한 LLM의 활용",
    "event": "한국CDE학회 2025 동계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2025-02-cde-winter-han.jpg"
   },
   {
    "date": "2024-08-22",
@@ -153,7 +167,8 @@
    "title": "적층 제조 적합 부품 식별을 위한 기준 및 절차 수립",
    "event": "한국CDE학회 2024 하계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2024-08-cde-summer-han.jpg"
   },
   {
    "date": "2024-05-31",
@@ -163,7 +178,8 @@
    "title": "Saliency-Aware Point Cloud Upsampling Approach for Edge Consolidation",
    "event": "ICMDT 2023",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2024-05-icmdt-kwon.jpg"
   },
   {
    "date": "2024-04-12",
@@ -173,7 +189,8 @@
    "title": "케이블 자동 라우팅을 위한 강화학습 기반 최적 케이블 형상 생성 방안",
    "event": "2024년 한국기계가공학회 춘계학술대회",
    "organizer": "",
-   "link": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11759765"
+   "link": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11759765",
+   "certificate": "assets/awards/2024-04-ksmpe-spring-kimm.jpg"
   },
   {
    "date": "2024-01-31",
@@ -183,7 +200,8 @@
    "title": "적층 제조의 탄소 배출량 예측을 위한 심층 신경망 활용",
    "event": "한국CDE학회 2024 동계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2024-01-cde-winter-ko.jpg"
   },
   {
    "date": "2024-01-31",
@@ -193,7 +211,8 @@
    "title": "3D 프린팅 품질 및 상태 관찰을 위한 웹 기반 디지털 트윈 구현",
    "event": "한국CDE학회 2024 동계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2024-01-cde-winter-bae.jpg"
   },
   {
    "date": "2023-12-22",
@@ -203,7 +222,8 @@
    "title": "A Review of Lifecycle Assessment (LCA) Cases in the Shipbuilding Industry",
    "event": "AeroNDT 2023",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2023-12-aerondt-ko.jpg"
   },
   {
    "date": "2023-08-25",
@@ -213,7 +233,8 @@
    "title": "적층 제조에서 설계 및 제조 정보 기반 전생애주기평가 도구 개발",
    "event": "한국CDE학회 2023 하계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2023-08-cde-summer-ko.jpg"
   },
   {
    "date": "2023-08-25",
@@ -223,7 +244,8 @@
    "title": "3D 프린팅을 위한 커스텀 제품의 최적 모듈화",
    "event": "한국CDE학회 2023 하계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2023-08-cde-summer-yoon.jpg"
   },
   {
    "date": "2023-08-24",
@@ -233,7 +255,8 @@
    "title": "기계 3D CAD 모델 자동 채점을 위한 형상 유사도 활용",
    "event": "한국CDE학회 2023 하계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2023-08-cde-summer-kim.jpg"
   },
   {
    "date": "2023-08-25",
@@ -243,7 +266,8 @@
    "title": "미분 가능한 샘플링과 점군-메쉬 거리를 활용한 QEM 간략화 메쉬의 원본 형상 복원 기법",
    "event": "한국CDE학회 2023 하계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2023-08-cde-summer-jeong.jpg"
   },
   {
    "date": "2023-02-10",
@@ -253,7 +277,8 @@
    "title": "2D 이미지의 특징점을 활용한 3D CAD 모델의 국소 형상 비교",
    "event": "한국CDE학회 2023 동계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2023-02-cde-winter-kim.jpg"
   },
   {
    "date": "2023-02-10",
@@ -263,7 +288,8 @@
    "title": "단면도의 형상 분산을 활용한 3D CAD 모델의 형상 유사도 비교",
    "event": "한국CDE학회 2023 동계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2023-02-cde-winter-yoon.jpg"
   },
   {
    "date": "2022-08-25",
@@ -273,7 +299,8 @@
    "title": "증강현실 기반 실내 화재 대피 내비게이션 시스템 개발",
    "event": "한국CDE학회 2022 하계학술대회",
    "organizer": "",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2022-08-cde-summer-kim.jpg"
   },
   {
    "date": "2020-11-20",
@@ -283,7 +310,8 @@
    "title": "효율적인 3D 프린팅을 위한 부품 분해 최적화",
    "event": "대한기계학회 대구경북지회 2020년 춘추계통합학술대회",
    "organizer": "",
-   "link": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10523588"
+   "link": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10523588",
+   "certificate": "assets/awards/2020-11-ksme-dg-oh.jpg"
   },
   {
    "date": "2015-08-19",
@@ -293,7 +321,8 @@
    "title": "형상 복잡도를 이용한 특징형상 기반 3D CAD 모델의 단순화",
    "event": "2015 한국CAD/CAM학회 하계학술대회, 용인",
    "organizer": "한국CAD/CAM학회",
-   "link": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE06517048"
+   "link": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE06517048",
+   "certificate": "assets/awards/2015-08-cadcam-summer-kwon.jpg"
   },
   {
    "date": "2014-11-01",
@@ -303,7 +332,8 @@
    "title": "Connectivity-preserving Simplification of Feature-based 3D CAD Part Models",
    "event": "ACDDE 2014, Jinan, China",
    "organizer": "China Society for Industrial and Applied Mathematics",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2014-11-acdde-kwon.jpg"
   },
   {
    "date": "2026-02-10",
@@ -313,7 +343,8 @@
    "title": "",
    "event": "CDE DX Awards 2025, 대학 부문",
    "organizer": "한국CDE학회",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2026-02-cde-dx-awards-gold.jpg"
   },
   {
    "date": "2025-12-12",
@@ -323,7 +354,8 @@
    "title": "",
    "event": "사용자 중심 융합설계연구회 2025년 적층제조 기반 융합설계 워크숍",
    "organizer": "대한기계학회 생산 및 설계공학부문",
-   "link": ""
+   "link": "",
+   "certificate": ""
   },
   {
    "date": "2025-11-28",
@@ -333,7 +365,8 @@
    "title": "",
    "event": "적층제조 융합설계 경진대회: Folding Chair",
    "organizer": "첨단분야 혁신융합대학 사업단 협의회",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2025-11-folding-chair-council.jpg"
   },
   {
    "date": "2025-11-21",
@@ -343,7 +376,8 @@
    "title": "",
    "event": "제10회 3D프린팅 BIZCON경진대회, 구동 부문",
    "organizer": "3D프린팅산업협회",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2025-11-bizcon-10th.jpg"
   },
   {
    "date": "2025-11-11",
@@ -353,7 +387,8 @@
    "title": "",
    "event": "2025 DfAM 경진대회, 산업부문",
    "organizer": "울산광역시",
-   "link": ""
+   "link": "",
+   "certificate": ""
   },
   {
    "date": "2025-09-30",
@@ -363,7 +398,8 @@
    "title": "",
    "event": "제4회 가상공학 플랫폼 소프트웨어(KIMM Cyber Lab) 활용 경진대회",
    "organizer": "한국기계연구원",
-   "link": ""
+   "link": "",
+   "certificate": ""
   },
   {
    "date": "2024-11-08",
@@ -373,7 +409,8 @@
    "title": "",
    "event": "사용자 중심 융합설계연구회 2024 첨단 융합설계 워크숍",
    "organizer": "대한기계학회 생산 및 설계공학부문",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2024-11-ksme-convergence-jeon.jpg"
   },
   {
    "date": "2024-10-19",
@@ -383,7 +420,8 @@
    "title": "",
    "event": "제9회 3D프린팅 BIZCON 경진대회, 구동 부문",
    "organizer": "3D프린팅산업협회",
-   "link": ""
+   "link": "",
+   "certificate": ""
   },
   {
    "date": "2023-10-26",
@@ -393,7 +431,8 @@
    "title": "",
    "event": "제1회 BDU 3D 경진대회",
    "organizer": "LS e-Mobility Solutions",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2023-10-bdu-3d-1st.jpg"
   },
   {
    "date": "2021-12-22",
@@ -403,7 +442,8 @@
    "title": "",
    "event": "2021 보조기기 아이디어 공모전",
    "organizer": "경기도",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2021-12-assistive-tech-grand.jpg"
   },
   {
    "date": "2021-11-20",
@@ -413,7 +453,8 @@
    "title": "",
    "event": "제6회 3D프린팅 BIZCON경진대회, 국방 부문",
    "organizer": "3D프린팅산업협회",
-   "link": ""
+   "link": "",
+   "certificate": "assets/awards/2021-11-bizcon-6th.jpg"
   },
   {
    "date": "2026-12-03",
@@ -423,7 +464,8 @@
    "title": "금속 적층 제조 기반 격자 구조를 적용한 유도 미사일 조종 날개의 경량화 설계",
    "event": "한국정밀공학회지, 43(7), 767-778",
    "organizer": "한국정밀공학회",
-   "link": "https://doi.org/10.7736/JKSPE.026.00026"
+   "link": "https://doi.org/10.7736/JKSPE.026.00026",
+   "certificate": ""
   }
  ]
 }
