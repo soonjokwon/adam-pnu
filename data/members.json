@@ -35,7 +35,7 @@
    "affiliation": "부산대학교 기계공학부 (지능형제조시스템전공)",
    "history": "",
    "lab": "ADAM Lab@PNU",
-   "research": "AI-driven design automation · Design for additive manufacturing"
+   "research": "Design Automation · DfAM"
   },
   {
    "name_ko": "",
@@ -51,7 +51,7 @@
    "affiliation": "",
    "history": "",
    "lab": "ADAM Lab@PNU",
-   "research": "LLM multi-agent part redesign for additive manufacturing"
+   "research": "LLM-based DfAM"
   },
   {
    "name_ko": "전예성",
@@ -67,7 +67,7 @@
    "affiliation": "",
    "history": "",
    "lab": "ADAM Lab@PNU",
-   "research": "Machining feature recognition in 3D CAD · Additive manufacturing design"
+   "research": "CAD Feature Recognition"
   },
   {
    "name_ko": "박현석",
@@ -83,7 +83,7 @@
    "affiliation": "",
    "history": "",
    "lab": "ADAM Lab@PNU",
-   "research": "Reinforcement learning for additive manufacturing part decomposition"
+   "research": "RL-based DfAM"
   },
   {
    "name_ko": "김정현",
@@ -99,7 +99,7 @@
    "affiliation": "",
    "history": "",
    "lab": "ADAM Lab@PNU",
-   "research": "Surrogate modeling for 3D stress prediction"
+   "research": "3D Stress Surrogate"
   },
   {
    "name_ko": "예브게니 유가이",
@@ -115,7 +115,7 @@
    "affiliation": "",
    "history": "",
    "lab": "ADAM Lab@PNU",
-   "research": "LLM multi-agent part redesign for additive manufacturing"
+   "research": "LLM-based DfAM"
   },
   {
    "name_ko": "김동빈",
@@ -131,7 +131,7 @@
    "affiliation": "",
    "history": "",
    "lab": "ADAM Lab@PNU",
-   "research": "CAD-based manufacturing process classification"
+   "research": "CAD Process Classification"
   },
   {
    "name_ko": "문광민",
@@ -147,7 +147,7 @@
    "affiliation": "",
    "history": "",
    "lab": "ADAM Lab@PNU",
-   "research": "Manufacturing process selection from 3D CAD models using VLMs and LLMs"
+   "research": "VLM Process Selection"
   },
   {
    "name_ko": "심현수",
@@ -163,7 +163,7 @@
    "affiliation": "",
    "history": "",
    "lab": "ADAM Lab@PNU",
-   "research": "Machining setup planning with VLM review"
+   "research": "Machining Setup Planning"
   },
   {
    "name_ko": "박우준",
@@ -179,7 +179,7 @@
    "affiliation": "",
    "history": "",
    "lab": "ADAM Lab@PNU",
-   "research": "Assembly disassembly sequence planning with reinforcement learning"
+   "research": "Assembly Sequence Planning"
   },
   {
    "name_ko": "김보성",
