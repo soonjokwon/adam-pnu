@@ -62,7 +62,7 @@ TABS = {
         "no", "title", "topics", "status", "number", "date", "link", "note",
     ],
     "awards": [
-        "date", "category", "award", "recipients", "title", "event", "organizer", "link",
+        "date", "category", "award", "recipients", "title", "event", "organizer", "link", "certificate",
     ],
     "members": [
         "name_ko", "name_en", "role", "position", "start", "end", "status",

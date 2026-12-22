@@ -1,5 +1,5 @@
 /* Awards timeline — sheet tab `awards`.
-   Columns: date,category,award,recipients,title,event,organizer,link
+   Columns: date,category,award,recipients,title,event,organizer,link,certificate
    category: paper | presentation | competition   URL params: ?category=… */
 (function () {
   var A = window.ADAM, el = A.el;
@@ -17,8 +17,11 @@
   var CAT_BY = {};
   CATS.forEach(function (c) { CAT_BY[c.id] = c; });
   var MEDAL = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 1h2.2l1 3.2L9.2 1H11L9 6.1" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="8" cy="10.2" r="4.3" fill="currentColor"/><path d="m8 7.9.7 1.5 1.6.2-1.2 1.1.3 1.6L8 11.5l-1.4.8.3-1.6-1.2-1.1 1.6-.2z" fill="#fff"/></svg>';
+  var CERT_ICON = '<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><rect x="2" y="2.5" width="12" height="11" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4.8 6h6.4M4.8 8.7h4.2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="10.8" cy="10.2" r="1.4" fill="currentColor"/></svg>';
   var state = { items: [], cat: canon(A.params.get("category")) || "all", q: "" };
   var refs = {};
+  var lb = null;
+  var lbTrigger = null;
 
   function canon(v) {
     var s = String(v || "").trim().toLowerCase();
@@ -37,13 +40,52 @@
       var cat = canon(r.category);
       if (!cat) { T.warn(i, award + ": category '" + (r.category || "") + "' 모름 → '기타'"); cat = "other"; }
       out.push({ date: date, cat: cat, award: award, recipients: r.recipients || "",
-        title: r.title || "", event: r.event || "", organizer: r.organizer || "", link: A.safeUrl(r.link), order: i,
+        title: r.title || "", event: r.event || "", organizer: r.organizer || "", link: A.safeUrl(r.link),
+        certificate: A.asset(r.certificate), order: i,
         hay: A.fold([award, r.recipients, r.title, r.event, r.organizer, date].join(" ")) });
     });
     out.sort(function (a, b) { return a.date === b.date ? a.order - b.order : (a.date < b.date ? 1 : -1); });
     T.done(out.length);
     return out;
   }
+
+  function closeCert() {
+    if (!lb) return;
+    lb.remove();
+    lb = null;
+    document.documentElement.classList.remove("aw-lb-open");
+    if (lbTrigger && typeof lbTrigger.focus === "function") {
+      try { lbTrigger.focus(); } catch (e) {}
+    }
+    lbTrigger = null;
+  }
+
+  function openCert(it, trigger) {
+    if (!it.certificate) return;
+    closeCert();
+    lbTrigger = trigger || document.activeElement;
+    var closeBtn = el("button", { type: "button", class: "aw-lb-x", "aria-label": "닫기", text: "×" });
+    closeBtn.addEventListener("click", closeCert);
+    var metaParts = [it.date.replace(/-/g, ".")];
+    if (it.event) metaParts.push(it.event);
+    if (it.organizer) metaParts.push(it.organizer);
+    var cap = el("div", { class: "aw-lb-cap" }, [
+      el("div", { class: "aw-lb-title", text: it.award }),
+      el("div", { class: "aw-lb-meta", text: metaParts.join(" · ") }),
+      it.recipients ? el("div", { class: "aw-lb-rec", text: it.recipients }) : null
+    ]);
+    var img = el("img", { class: "aw-lb-img", src: it.certificate, alt: it.award + " 상장" });
+    var stage = el("div", { class: "aw-lb-stage" }, [closeBtn, img, cap]);
+    lb = el("div", { class: "aw-lb", role: "dialog", "aria-modal": "true", "aria-label": it.award + " 상장" }, [stage]);
+    lb.addEventListener("click", function (e) { if (e.target === lb) closeCert(); });
+    document.body.appendChild(lb);
+    document.documentElement.classList.add("aw-lb-open");
+    closeBtn.focus();
+  }
+
+  document.addEventListener("keydown", function (e) {
+    if (lb && e.key === "Escape") { e.preventDefault(); closeCert(); }
+  });
 
   function shell() {
     mount.innerHTML = "";
@@ -113,14 +155,33 @@
     var rec = el("div", { class: "aw-rec" });
     rec.appendChild(A.authors(it.recipients));
     var ev = el("div", { class: "aw-event" }, [it.event, it.organizer ? el("span", { class: "org", text: (it.event ? " · " : "") + it.organizer }) : null]);
-    var cardEl = el("article", { class: "aw-card", "data-cat": it.cat }, [
+    var footItems = [];
+    if (it.link) {
+      footItems.push(el("a", { class: "ax-link", href: it.link, target: "_blank", rel: "noopener", text: /doi\.org/.test(it.link) ? "DOI" : "LINK" }));
+    }
+    if (it.certificate) {
+      var certBtn = el("button", { type: "button", class: "ax-link aw-cert-btn", "aria-label": it.award + " 상장 보기", title: "상장 보기" }, [
+        el("span", { class: "aw-cert-ic", html: CERT_ICON }),
+        el("span", { text: "상장" })
+      ]);
+      certBtn.addEventListener("click", function (e) { e.stopPropagation(); openCert(it, certBtn); });
+      footItems.push(certBtn);
+    }
+    var cardAttrs = { class: "aw-card" + (it.certificate ? " aw-has-cert" : ""), "data-cat": it.cat };
+    var cardEl = el("article", cardAttrs, [
       el("div", { class: "aw-top" }, [el("span", { class: "aw-date", text: it.date.replace(/-/g, ".") }), el("span", { class: "aw-cat", text: cat.lb + " · " + cat.ko })]),
       el("h4", { class: "aw-name" }, [el("span", { html: MEDAL }), el("span", { text: it.award })]),
       it.title ? el("div", { class: "aw-title", text: it.title }) : null,
       it.recipients ? rec : null,
       (it.event || it.organizer) ? ev : null,
-      el("div", { class: "aw-foot" }, [it.link ? el("a", { class: "ax-link", href: it.link, target: "_blank", rel: "noopener", text: /doi\.org/.test(it.link) ? "DOI" : "LINK" }) : null])
+      el("div", { class: "aw-foot" }, footItems)
     ]);
+    if (it.certificate) {
+      cardEl.addEventListener("click", function (e) {
+        if (e.target && e.target.closest && e.target.closest("a, button")) return;
+        openCert(it, cardEl);
+      });
+    }
     A.markKey(cardEl, "award", it.award || it.title);
     return cardEl;
   }
