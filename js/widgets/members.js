@@ -1,5 +1,5 @@
 /* Team — sheet tab `members`.
-   Columns: name_ko,name_en,role,position,start,end,status,photo,email,link,affiliation,history,lab
+   Columns: name_ko,name_en,role,position,start,end,status,photo,email,link,affiliation,history,lab,research
    role: professor | postdoc | phd | ms-phd | ms | undergrad   status: current | alumni
    URL params: ?alumni=1 (open alumni) &join=0 (hide "We're looking for you" cards) */
 (function () {
@@ -55,7 +55,7 @@
       out.push({ ko: (r.name_ko || "").trim(), en: (r.name_en || "").trim(), name: name, role: role,
         position: r.position || "", start: ymText(r.start), end: ymText(r.end), status: status,
         photo: A.asset(r.photo), email: (r.email || "").trim(), link: memberProfileLink(r.link),
-        affiliation: r.affiliation || "", history: r.history || "", lab: r.lab || "", order: i });
+        affiliation: r.affiliation || "", history: r.history || "", lab: r.lab || "", research: (r.research || "").trim(), order: i });
     });
     T.done(out.length);
     return out;
@@ -97,6 +97,7 @@
         el("h3", { class: "nm" }, [it.ko || it.en, it.ko && it.en ? el("span", { class: "en", text: it.en }) : null]),
         el("div", { class: "pos", text: [it.position, since && "(" + since + ")"].filter(Boolean).join(" ") }),
         it.affiliation ? el("div", { class: "aff", text: it.affiliation }) : null,
+        it.research ? el("div", { class: "mb-research mb-research--pi", text: it.research }) : null,
         el("div", { class: "act" }, [
           it.email ? el("a", { class: "ax-link mail", href: "mailto:" + it.email, text: it.email, target: "_blank", rel: "noopener" }) : null,
           it.link ? el("a", isExt(it.link) ? { class: "ax-link", href: it.link, target: "_blank", rel: "noopener", text: "Profile" } : { class: "ax-link", href: it.link, text: "Profile" }) : null
@@ -116,6 +117,7 @@
         el("div", { class: "mb-name", text: it.ko || it.en }),
         it.ko && it.en ? el("div", { class: "mb-en", text: it.en }) : null,
         it.position ? el("div", { class: "mb-pos", text: it.position }) : null,
+        it.research ? el("div", { class: "mb-research", text: it.research }) : null,
         it.start ? el("div", { class: "mb-since" }, ["Since ", el("b", { text: it.start })]) : null
       ])
     ]);

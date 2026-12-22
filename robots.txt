@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://soonjokwon.github.io/adam-pnu/sitemap.xml
