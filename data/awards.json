@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "awards",
- "extracted": "2026-12-18T09:08:06Z",
+ "extracted": "2026-12-22T01:04:55Z",
  "note": "category: paper | presentation | competition.",
  "columns": [
   "date",
@@ -64,6 +64,26 @@
    "event": "한국CAD/CAM학회 논문집, 18(3), 167-176",
    "organizer": "한국CAD/CAM학회",
    "link": "https://doi.org/10.7315/CADCAM.2013.167"
+  },
+  {
+   "date": "2026-12-18",
+   "category": "presentation",
+   "award": "Best Poster Award",
+   "recipients": "Y. Yugai, R. Gandhi, S. Kim, S. Kwon",
+   "title": "LLM-assisted multi-agent part redesign for additive manufacturing using a knowledge graph",
+   "event": "ISDAM 2026",
+   "organizer": "",
+   "link": ""
+  },
+  {
+   "date": "2026-11-27",
+   "category": "presentation",
+   "award": "우수논문상",
+   "recipients": "심현수, 권순조",
+   "title": "VLM 검토를 결합한 레이캐스팅 기반 절삭가공 셋업 계획",
+   "event": "2026 한국기계가공학회 추계학술대회",
+   "organizer": "",
+   "link": ""
   },
   {
    "date": "2026-11-25",

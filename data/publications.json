@@ -2,7 +2,7 @@
  "lab": "ADAM Lab@PNU",
  "source": "https://docs.google.com/spreadsheets/d/1bmfsOkVl16OJ2KWzWJG6NtV5Ds98fXKnSiRtxKxgzlw",
  "sheet_tab": "publications",
- "extracted": "2026-12-18T09:08:06Z",
+ "extracted": "2026-12-22T01:04:55Z",
  "note": "type: journal-intl | journal-kr | conf-intl | conf-kr | in-prep | other.",
  "columns": [
   "type",
@@ -1140,7 +1140,7 @@
    "presentation": "poster",
    "status": "presented",
    "link": "",
-   "note": "",
+   "note": "Best Poster Award",
    "extra_label": "",
    "extra_link": ""
   },
@@ -1701,7 +1701,7 @@
    "presentation": "poster",
    "status": "presented",
    "link": "",
-   "note": "",
+   "note": "우수논문상",
    "extra_label": "",
    "extra_link": ""
   },
