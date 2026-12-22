@@ -16,6 +16,15 @@
  "items": [
   {
    "date": "2026-12-18",
+   "title_ko": "예브게니 유가이, ISDAM 2026 Best Poster Award",
+   "title_en": "Yevgeniy Yugai received the Best Poster Award at ISDAM 2026 in Jeju.",
+   "tag": "Award",
+   "link": "",
+   "image": "",
+   "link2": ""
+  },
+  {
+   "date": "2026-12-18",
    "title_ko": "김정현·박현석, ISDAM 2026 포스터 발표",
    "title_en": "Jeonghyeon Kim and Hyeonseok Park presented posters at ISDAM 2026 in Jeju.",
    "tag": "Event",
@@ -46,6 +55,15 @@
    "title_ko": "김호건·이화정 학사과정, 학부연구생으로 합류",
    "title_en": "Hogeon Kim and Hwajeong Lee joined ADAM Lab as undergraduate researchers.",
    "tag": "Member",
+   "link": "",
+   "image": "",
+   "link2": ""
+  },
+  {
+   "date": "2026-11-27",
+   "title_ko": "심현수, 2026 한국기계가공학회 추계학술대회 포스터 논문 우수논문상",
+   "title_en": "Hyeonsu Shim received the Excellent Poster Paper Award at the KSMPE 2026 Autumn Conference in Jeju.",
+   "tag": "Award",
    "link": "",
    "image": "",
    "link2": ""
